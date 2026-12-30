@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haunted House Escape</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="hud">
+        <h2>HAUNTED HOUSE</h2>
+        <p id="objective">Find the key and escape!</p>
+        <p id="keyStatus">Key: Not Found</p>
+        <p id="message"></p>
+    </div>
+
+    <div id="crosshair">+</div>
+
+    <div id="startScreen">
+        <h1>HAUNTED HOUSE</h1>
+        <p>Find the key. Unlock the exit. Escape!</p>
+        <button id="startButton">PLAY GAME</button>
+        <p class="controls">
+            WASD - Move | Mouse - Look<br>
+            E - Interact | ESC - Pause
+        </p>
+    </div>
+
+    <div id="endScreen" class="hidden">
+        <h1 id="endTitle">GAME OVER</h1>
+        <p id="endText"></p>
+        <button onclick="location.reload()">PLAY AGAIN</button>
+    </div>
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+        }
+    }
+    </script>
+
+    <script type="module" src="game.js"></script>
+</body>
+</html>
