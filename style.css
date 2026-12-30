@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow: hidden;
+    background: #050505;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+canvas {
+    display: block;
+}
+
+#hud {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 5;
+    background: rgba(0, 0, 0, 0.65);
+    padding: 15px 20px;
+    border-left: 3px solid #a00000;
+    pointer-events: none;
+}
+
+#hud h2 {
+    color: #e33;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+#hud p {
+    margin-top: 7px;
+    font-size: 14px;
+}
+
+#message {
+    color: #ffcc55;
+}
+
+#crosshair {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 25px;
+    z-index: 4;
+    pointer-events: none;
+}
+
+#startScreen,
+#endScreen {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.92);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    text-align: center;
+}
+
+#startScreen h1,
+#endScreen h1 {
+    font-size: clamp(35px, 7vw, 70px);
+    color: #b00000;
+    letter-spacing: 5px;
+    text-shadow: 0 0 25px red;
+    margin-bottom: 20px;
+}
+
+button {
+    margin: 25px;
+    padding: 15px 35px;
+    background: #a00000;
+    border: 1px solid #ff4444;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #e00000;
+    transform: scale(1.05);
+}
+
+.controls {
+    line-height: 2;
+    color: #aaa;
+    margin-top: 10px;
+}
+
+.hidden {
+    display: none !important;
+}
